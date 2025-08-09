@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rugby info</title>
+
+  <style>
+    body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 40em;
+  background-image: url(https://wallpapercave.com/wp/wp2896754.jpg);
+}
+
+.accordionTitle {
+  cursor: pointer;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.accordionTitle + .accordionContent {
+  display: none;
+}
+
+.accordionTitle.is-open + .accordionContent {
+  display: block;
+}
+#img1{
+  position: relative;
+  display: flex;
+  right: 430px;
+  margin-top: -180px;
+  height: 300px;
+  width: 300px;
+
+}
+#p1{
+  text-align: start;
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  position: relative;
+  right: 430px;
+}
+#p2{
+   text-align: start;
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  position: relative;
+}
+#img2{
+   display: flex;
+  left: 230px;
+  margin-top: -180px;
+  height: 300px;
+  width: 300px;
+}
+
+#img3{
+  margin: -580px;
+  display: flex;
+  left: 1230px;
+ position: relative;
+  height: 300px;
+  width: 300px;
+}
+#p3{
+  position: relative;
+  
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+  </style>
+</head>
+<body>
+    <h1>top 3 country</h1>
+
+  <div>
+    <div class="accordionItem">
+      <h2 class="accordionTitle">number one</h2>
+      <div class="accordionContent">
+        <p>new zeland</p>
+      </div>
+    </div>
+
+    <div class="accordionItem">
+      <h2 class="accordionTitle">number two</h2>
+      <div class="accordionContent">
+        <p>australy</p>
+      </div>
+    </div>
+
+    <div class="accordionItem">
+      <h2 class="accordionTitle">number three</h2>
+      <div class="accordionContent">
+        <p>franch</p>
+      </div>
+    </div> 
+
+    <div>
+
+      <img id="img1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTExLJBkorWc-SomcWjGdeCyJ0RgFLo8J_tRg&s" alt="">
+      <p id="p1">this is the team how is number one</p>
+
+      <img id="img2" src="https://flagsireland.com/cdn/shop/files/AustraliaRugbyCrestFlag.jpg?v=1692715958" alt="">
+
+      <p id="p2">this is the team how win world cup last 2003</p>
+
+      <img id="img3" src="https://flagsireland.com/cdn/shop/files/FranceRugbyCrestFlag.png?v=1704803619" alt="">
+      <p id="p3" >this is my favorite team for all</p>
+    </div>
+
+    <script>
+      const accordionTitles = document.querySelectorAll(".accordionTitle");
+
+accordionTitles.forEach((accordionTitle) => {
+  accordionTitle.addEventListener("click", () => {
+    if (accordionTitle.classList.contains("is-open")) {
+      accordionTitle.classList.remove("is-open");
+    } else {
+      const accordionTitlesWithIsOpen = document.querySelectorAll(".is-open");
+      accordionTitlesWithIsOpen.forEach((accordionTitleWithIsOpen) => {
+        accordionTitleWithIsOpen.classList.remove("is-open");
+      });
+      accordionTitle.classList.add("is-open");
+    }
+  });
+});
+
+
+
+    </script>
+  
+</body>
+</html>

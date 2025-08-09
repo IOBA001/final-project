@@ -1,0 +1,129 @@
+<html>
+    <title>rugby.web</title>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="./final.css">
+    </head>
+    <body>
+
+       <div id="cookie-banner">
+        This website uses cookies to ensure you get the best experience.
+       <button id="accept-cookies">Got it!</button>
+        </div>
+
+        <div class="meny_bar">
+
+            <img id="pic1" src="https://rugby.ge/white-mobile.png" alt="">
+
+            <ul>
+                 <li><a href="./sing.html">Sign in</a></li>    
+                 <li><a href="./contact.html">Contact us</a></li>   
+                
+                 <li onclick="toggleMenu()">
+                    <a href="#">Information<i class="fas fa-caret-down"></i> </a>
+                 </li>
+                 
+                 <div id="dropdownContent"  class="drop">
+                     <ul>
+                        <li><a href="#">First local</a></li>
+                        <li><a href="#">Ruls</a></li>
+                        <li><a href="#">team of georgia </a>
+                        <li><a href="#">6 nations</a></li>
+                    </ul>
+                 </div>
+                
+                 <li><a href="./about us.html">About us</a></li>   
+                 
+                <li><a href="./rugbylive.html">rugby live</a></li>
+                 
+
+              
+            </ul>
+        </div>
+
+        <main>
+
+            <img id="sudia" src="https://api.uilibrary.it.com/files/2025-05-01T09-53-17.999Znika.webp" alt="">
+
+            <div class="box1">
+                
+            <p id="txt1">Nika Amashukeli on the British and Irish Lions tour!  </p>
+
+            </div>
+
+            <img id="pic2" src="https://api.uilibrary.it.com/files/2025-04-29T16-16-26.802Z1_3d129cf5_b861_40db_af29_b8dbd841ea8d.webp" alt="">
+            
+            <div class="box2">
+
+                <p id="txt2">Two Georgians in European Rugby Committees</p>
+
+            </div>
+
+            <img id="pic3" src="https://api.uilibrary.it.com/files/2025-04-27T16-50-57.386Z489383287_1240189244777500_7887106793530296124_n.webp" alt="">
+             
+            <p id="txt3">First League | ‘Tsikara’ remains in the top three</p>
+
+            <img id="pic4" src="https://api.uilibrary.it.com/files/2025-04-29T10-50-38.587Z1_4N9C7561.webp" alt="">
+        
+            <p id="txt4">Georgia's Special Olympics team to defend title in Paris</p>
+        </main>
+        <footer>
+            
+            <img id="d1" src="https://api.uilibrary.it.com/files/2025-04-14T10-09-45.471Zsportis.webp" alt="">
+            <img id="d2" src="https://api.uilibrary.it.com/files/2024-10-16T09-12-59.159Zcartu.webp" alt="">
+            <img id="d3" src="https://api.uilibrary.it.com/files/2025-02-07T10-58-39.349Z________________________________________.webp" alt="">
+            <img id="d4" src="https://api.uilibrary.it.com/files/2024-10-16T08-09-06.688ZMacron_Woodmark_Hero_Orizz_NEG.webp" alt="">
+            <img id="d5" src="https://api.uilibrary.it.com/files/2024-10-16T08-13-56.562Zn16.webp" alt="">
+            <img id="d6" src="https://api.uilibrary.it.com/files/2024-10-16T08-51-25.927Zrugby_tv.webp" alt="">
+       
+           
+        </footer>
+
+        
+        <script >
+            function toggleMenu(){
+               let link = document.getElementById('dropdownContent')
+                                 
+          if (link.style.display === 'block') {
+            link.style.display = 'none';
+          }  else{
+            link.style.display = 'block'
+          }
+        }
+         function getCookie(name) {
+      const value = "; " + document.cookie;
+      const parts = value.split("; " + name + "=");
+      if (parts.length === 2) return parts.pop().split(";").shift();
+    }
+
+    
+    function setCookie(name, value, days) {
+      const expires = new Date(Date.now() + days * 864e5).toUTCString();
+      document.cookie = name + "=" + value + "; expires=" + expires + "; path=/";
+    }
+
+    
+    window.onload = function() {
+      if (!getCookie('cookieConsent')) {
+        document.getElementById('cookie-banner').style.display = 'block';
+      }
+
+      document.getElementById('accept-cookies').onclick = function() {
+        setCookie('cookieConsent', 'true', 365);
+        document.getElementById('cookie-banner').style.display = 'none';
+      };
+    };
+     const people = [
+    { name: "Alice", sport: "rugby" },
+    { name: "Bob", sport: "football" },
+    { name: "Charlie", sport: "rugby" },
+    { name: "Dana", sport: "basketball" }
+];
+
+const rugbyFans = people.filter(person => person.sport === "rugby");
+
+console.log(rugbyFans);
+          
+        </script>
+    </body>
+</html>
